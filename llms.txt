@@ -1,0 +1,13 @@
+# Seono Yun
+
+> Seono Yun is a Ph.D. student in Economics at the University of California, Santa Cruz. Research interests: health economics, public economics, and applied microeconomics, focusing on how healthcare policies affect patients and physicians.
+
+## Working Papers
+
+- [Responses to Medicare Shared Savings Payments](https://seonoyun.github.io/research/mssp/): Regression discontinuity evidence on how shared savings payments in the Medicare Shared Savings Program (MSSP) change Accountable Care Organizations' (ACOs') participation, assigned beneficiaries, and physicians' choice of riskier contracts. PDF: https://seonoyun.github.io/files/seonoyun_mssp.pdf
+- [The Effect of Medicaid Expansion on Sexually Transmitted Infections](https://seonoyun.github.io/research/medicaid-sti/): Staggered difference-in-differences evidence on how the ACA Medicaid expansion affected insurance coverage and reported STIs (gonorrhea, chlamydia, syphilis) among men aged 20–29. PDF: https://seonoyun.github.io/files/seonoyun_medicaid_sti.pdf
+
+## Contact
+
+- Homepage: https://seonoyun.github.io/
+- Email: syun7@ucsc.edu

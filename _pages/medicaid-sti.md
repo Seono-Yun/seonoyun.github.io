@@ -5,6 +5,9 @@ title: "The Effect of Medicaid Expansion on Sexually Transmitted Infections"
 excerpt: "Seono Yun studies how Affordable Care Act Medicaid expansion affected insurance coverage and reported sexually transmitted infections among men aged 20–29 using ACS and CDC AtlasPlus data."
 author_profile: false
 robots: index, follow
+citation_author: "Yun, Seono"
+citation_date: "2026/09/26"
+citation_pdf: "/files/seonoyun_medicaid_sti.pdf"
 ---
 
 <script type="application/ld+json">
@@ -22,7 +25,15 @@ robots: index, follow
     }
   },
   "url": "https://seonoyun.github.io/research/medicaid-sti/",
+  "datePublished": "2026-09-26",
   "dateModified": "2026-10-23",
+  "genre": "Working paper",
+  "abstract": "This paper examines the effects of the Affordable Care Act (ACA) Medicaid expansion on insurance coverage and reported sexually transmitted infections (STIs) among men aged 20–29. I use American Community Survey (ACS) and CDC Atlas-Plus data from 2009–2018. Using a difference-in-differences estimator that accounts for staggered adoption, I compare expansion cohorts with states that remained untreated during the study period. In the specifications with controls, Medicaid enrollment increases by 6.37 percentage points in the state panel. The estimated increase in reported gonorrhea is 54.69 cases per 100,000 men, equivalent to 16.9% of the treated-state average before expansion. The estimates provide no clear evidence of changes in chlamydia or primary and secondary syphilis. Because the outcome measures reported diagnoses, the estimates may reflect changes in testing and diagnosis as well as underlying infections.",
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://seonoyun.github.io/files/seonoyun_medicaid_sti.pdf",
+    "encodingFormat": "application/pdf"
+  },
   "keywords": [
     "Medicaid expansion",
     "Affordable Care Act",
@@ -45,10 +56,10 @@ robots: index, follow
 
 This paper examines the effects of the Affordable Care Act (ACA) Medicaid expansion on insurance coverage and reported sexually transmitted infections (STIs) among men aged 20–29. I use American Community Survey (ACS) and CDC Atlas-Plus data from 2009–2018. Using a difference-in-differences estimator that accounts for staggered adoption, I compare expansion cohorts with states that remained untreated during the study period. In the specifications with controls, Medicaid enrollment increases by 6.37 percentage points in the state panel. The estimated increase in reported gonorrhea is 54.69 cases per 100,000 men, equivalent to 16.9% of the treated-state average before expansion. The estimates provide no clear evidence of changes in chlamydia or primary and secondary syphilis. Because the outcome measures reported diagnoses, the estimates may reflect changes in testing and diagnosis as well as underlying infections.
 
-[Draft PDF](https://www.dropbox.com/scl/fi/erci2kg181iaicubtvn09/MEandSTI.pdf?rlkey=snfmypd9rb3k2eq4ch3y4j06h&raw=1)
+[Draft PDF](/files/seonoyun_medicaid_sti.pdf)
 
 <iframe
-  src="https://www.dropbox.com/scl/fi/erci2kg181iaicubtvn09/MEandSTI.pdf?rlkey=snfmypd9rb3k2eq4ch3y4j06h&amp;raw=1"
+  src="/files/seonoyun_medicaid_sti.pdf"
   title="Draft PDF: The Effect of Medicaid Expansion on Sexually Transmitted Infections"
   width="100%"
   height="850"
